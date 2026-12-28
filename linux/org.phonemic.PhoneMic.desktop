@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PhoneMic
+Comment=Use your Android phone as a microphone or PC headphones
+Comment[pt_BR]=Use seu Android como microfone ou fone do computador
+Exec=phonemic
+Icon=org.phonemic.PhoneMic
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true
